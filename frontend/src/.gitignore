@@ -1,0 +1,22 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+**/target/
+**/uploads/
+
+# Environment / secrets
+.env
+*.env
+application-local.properties
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+/backend/resume-analyzer-backend/resume-analyzer-backend/uploads/
+
